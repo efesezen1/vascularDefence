@@ -1,0 +1,4 @@
+node_modules/
+vascular_core.db
+vascular_core.db-wal
+vascular_core.db-shm
